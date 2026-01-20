@@ -1,0 +1,212 @@
+@font-face {
+   font-family: "Satoshi";
+   src: url("../fonts/Satoshi-Regular.otf");
+}
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   user-select: none;
+}
+
+body {
+   background: #212121;
+   color: #fff;
+   min-height: 100vh;
+   font-family: "Satoshi";
+   color-scheme: dark;
+
+   display: flex;
+      align-items: center;
+      justify-content: center;
+}
+
+::-webkit-scrollbar {
+   background: #00000000;
+   width: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+   background: #464646;
+   border-radius: 10px;
+   border: 4px solid #212121;
+}
+.main {
+   width: 100%;
+   height: 100% !important;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+}
+
+.top-bar {
+   width: 100%;
+}
+
+.game-layout {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 16px;
+   width: 100%;
+}
+
+.progress-bar {
+   width: 18px;
+   height: 70vmin;
+   max-height: 80vh;
+   background: #0f0f0f;
+   border-radius: 10px;
+   overflow: hidden;
+   border: 1px solid #2a2a2a;
+   display: flex;
+   flex-direction: column;
+   box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
+.progress-black {
+   background: #111;
+   flex: 1;
+   transition: flex 0.25s ease;
+}
+
+.progress-white {
+   background: #f2f2f2;
+   flex: 1;
+   transition: flex 0.25s ease;
+}
+
+.board {
+   background-image: url("../img/board.jpg");
+   width: 90%;
+   height: 90%;
+   aspect-ratio: 1;
+   background-size: cover;
+   margin: auto;
+   border-radius: 10px;
+   border: 8px solid #0000008e;
+
+
+   .grid {
+      width: 100%;
+      height: 100%;
+display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      grid-template-rows: repeat(8, 1fr);
+
+      .grid-item {
+         column-span: 1;
+         font-size: 11px;
+         cursor: pointer;
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         border-radius: 10px;
+         margin: 2px;
+         
+      }
+   }
+
+}
+
+.grid-item.move-highlight {
+   background: rgba(65, 185, 70, 0.6);
+}
+
+.grid-item.capture-highlight {
+   background: rgba(220, 70, 70, 0.6);
+}
+
+.grid-item:hover {
+   background: #00000038;
+}
+
+.grid-item:hover .piece {
+   transform: scale(1.2);
+}
+
+.console {
+   background: rgb(100, 100, 100);
+   width: 100%;
+   height: 30px;
+   margin-top: 10px;
+   font-size: 16px;
+   padding: 0 20px;
+   display: flex;
+   align-items: center;
+}
+.piece {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   transition: all 0.2s ease;
+}
+.piece-img {
+   width: 85%;
+   height: 85%;
+   object-fit: contain;
+   pointer-events: none;
+}
+
+.green {
+   background: rgba(0, 210, 0, 0.494);
+}
+
+.modal {
+   position: fixed;
+   inset: 0;
+   background: rgba(0, 0, 0, 0.65);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   z-index: 10;
+}
+
+.modal.hidden {
+   display: none;
+}
+
+.modal-content {
+   background: #1e1e1e;
+   border: 1px solid #2b2b2b;
+   border-radius: 14px;
+   padding: 16px 18px;
+   min-width: 240px;
+   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+.modal-title {
+   font-size: 14px;
+   text-transform: uppercase;
+   letter-spacing: 0.6px;
+   margin-bottom: 12px;
+}
+
+.modal-options {
+   display: flex;
+   gap: 10px;
+}
+
+.promo-btn {
+   width: 48px;
+   height: 48px;
+   border-radius: 8px;
+   background: #2b2b2b;
+   border: 1px solid #3a3a3a;
+   cursor: pointer;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.promo-btn:hover {
+   background: #343434;
+}
+
+.promo-btn img {
+   width: 32px;
+   height: 32px;
+   pointer-events: none;
+}

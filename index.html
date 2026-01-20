@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8" />
+   <title>Chess</title>
+   <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+   <div class="main">
+      <div class="game-layout">
+         <div class="progress-bar" aria-label="Material balance">
+            <div class="progress-black" id="progress-black"></div>
+            <div class="progress-white" id="progress-white"></div>
+         </div>
+
+         <div class="board">
+            <div class="grid">
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            <div class="grid-item"></div>
+            </div>     
+         </div>
+      </div>
+      
+      <div class="console"></div>
+   </div>
+
+   <div class="modal hidden" id="promotion-modal" role="dialog" aria-modal="true" aria-label="Promotion">
+      <div class="modal-content">
+         <div class="modal-title">Promocija</div>
+         <div class="modal-options">
+            <button class="promo-btn" data-piece="q" aria-label="Queen"></button>
+            <button class="promo-btn" data-piece="r" aria-label="Rook"></button>
+            <button class="promo-btn" data-piece="b" aria-label="Bishop"></button>
+            <button class="promo-btn" data-piece="n" aria-label="Knight"></button>
+         </div>
+      </div>
+   </div>
+
+
+   <script src="assets/js/renderer.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "electron-basic",
+  "version": "1.0.0",
+  "main": "assets/js/main.js",
+  "scripts": {
+    "dev": "electron .",
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-reload": "1.5.0"
+  }
+}
